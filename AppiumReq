@@ -1,0 +1,40 @@
+Things needed to do mobile automation
+1. JDK to be installed & Java home to be configured
+
+2. Android Studio + SDK to be installed & Android home path to be configured
+# Verify Android SDK
+adb version
+adb devices  # device must show as "device"
+# Common env (zsh)
+export ANDROID_SDK_ROOT=$HOME/Library/Android/sdk
+export PATH=$PATH:$ANDROID_SDK_ROOT/platform-tools
+brew install node
+3. Node.js to be installed
+
+4. Appium2 server to be installed & Drivers to be installed & Plugins to be installed
+Appium 2.x
+# npm install -g appium
+# appium -v
+Drivers
+# appium driver install uiautomator2
+# appium driver install xcuitest
+# Inspector (optional GUI)
+npm install -g @appium/inspector
+
+5. Install required plugins
+Appium 2.x server plugins (most used)
+images: Find elements by image; do image comparison when IDs/CSS aren’t reliable.
+execute-driver: Run small server‑side scripts in one call (reduce chattiness, advanced flows).
+gestures: Cross‑platform high‑level gestures (swipe, pinch, drag) with sane defaults.
+relaxed-caps: Loosen capability schema validation; useful for vendor/experimental caps.
+device-farm: Manage pools of real/emulated devices; schedule/parallelize sessions.
+ocr: Locate elements by on‑screen text via OCR (Tesseract); handy for canvas/legacy apps.
+Useful commands:
+List installed:
+# appium plugin list --installed
+Browse available:
+# appium plugin list --updates (and docs on appium.io)
+Install:
+# appium plugin install <name>
+Enable at runtime:
+# appium --use-plugins=<comma-separated>
