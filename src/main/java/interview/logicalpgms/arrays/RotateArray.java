@@ -15,9 +15,7 @@ public class RotateArray {
         for(int i=0; i<nums.length-k; i++){
             outPut[i+k] = nums[i];
         }
-        for(int i=0; i<nums.length; i++){
-            nums[i] = outPut[i];
-        }
+        nums = outPut;
         System.out.println("Rotated array => "+Arrays.toString(nums));
     }
 

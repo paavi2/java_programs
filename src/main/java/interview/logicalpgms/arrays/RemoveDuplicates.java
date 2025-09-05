@@ -19,7 +19,7 @@ public class RemoveDuplicates {
                 j++;
             }
         }
-        ar = Arrays.copyOf(outArray,j);
+        ar = outArray;
         System.out.println("After removing duplicates : Output => "+Arrays.toString(ar));
         return j;
     }
